@@ -1,0 +1,8 @@
+torch
+sentence-transformers
+transformers
+protobuf==4.25.3
+pandas
+numpy
+scikit-learn
+nltk
